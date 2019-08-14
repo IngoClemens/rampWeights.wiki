@@ -11,11 +11,13 @@ When disconnecting the ramp weights node from a deformer or even deleting it you
 The ramp weights node also has a couple of presets to create centered or mirrored results which cater for a greater variety of effects.
 
 [rampWeights in Vimeo](https://vimeo.com/311842397)
+[rampWeights Attributes](https://github.com/IngoClemens/rampWeights/wiki/Attributes-Ramp-Weights)
 
 ### weightsServer ###
 The weights server node can control deformer weights dynamically through influence objects, such as transforms, curves or meshes, or with any standard Maya shading network. The radius and strength of each influence can either be controlled globally or per influence. Furthermore the weight server node can act as a link between skin cluster weights and deformer weights.
 
 [weightsServer on Vimeo](https://vimeo.com/256378129)
+[weightsServer Attributes](https://github.com/IngoClemens/rampWeights/wiki/Attributes-Weights-Server)
 
 ## Important SHAPES Note ##
 The rampWeights and weightsServer nodes are also part of the [SHAPES](http://www.braverabbit.com/shapes/) plug-in, our advanced blend shape editor for Maya. If you have the SHAPES Blend Shape Editor installed it's not necessary to download these newer versions of the plug-ins.
