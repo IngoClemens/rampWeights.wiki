@@ -2,7 +2,7 @@
 
 The toolset includes two two weight controller nodes for Autodesk Maya to control blend shape weights or weighted deformers for various effects.
 
-Originally the plug-ins were part of the blend shape editor [SHAPES](http://www.braverabbit.com/shapes/). The open source release is intended to give people easier access to these nodes even without the editor.
+Originally the plug-ins were part of the blend shape editor [SHAPES](http://www.braverabbit.com/shapes/). The open source release is intended to give easier access to these nodes even without the editor.
 
 ### rampWeights ###
 The ramp weights node gives fast access to splitting blend shape targets or weighted deformers along any axis.
