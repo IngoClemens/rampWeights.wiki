@@ -1,3 +1,9 @@
+## General ##
+When properly installed the default Deform menus of the main Maya menu bar contain the menu items **Edit Ramp Weights** and **Edit Weights Server** at the bottom.
+
+All controls in the editors feature tooltips.
+Select the nodes in the Attribute Editor to edit additional attributes which are not included in the editor.
+
 ## Setup ##
 * Open the editor by choosing Main _Menu > Deform > Edit Ramp Weights_ or _Edit Weights Server_.
 * Select the blend shape channel from the channel box or deformer which should be controlled.
