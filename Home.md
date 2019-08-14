@@ -19,4 +19,4 @@ The weights server node can control deformer weights dynamically through influen
 
 ### Important SHAPES Note ###
 The rampWeights and weightsServer nodes are also part of the [SHAPES](http://www.braverabbit.com/shapes/) plug-in, our advanced blend shape editor for Maya. If you have the SHAPES Blend Shape Editor installed it's not necessary to download these newer versions of the plug-ins.
-Please see the section **SHAPES Information** at the bottom of this document.
+Please see the section [SHAPES Information](https://github.com/IngoClemens/rampWeights/wiki/SHAPES-Information) at the bottom of this document.
