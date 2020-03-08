@@ -1,3 +1,7 @@
+**4.1.0 (2020-03-07)**
+* Added support for Maya 2020.
+* Fixed that when using more than one controller source the attributes will perform with an offset resulting in a shift of the effect.
+
 **4.0.0 (2019-08-14)**
 * Added the weightsServer node to the toolset as another way of controlling deformer weights.
 * General improvements with parallel evaluation.
